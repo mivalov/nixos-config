@@ -11,8 +11,9 @@ in
   dconf = {
     enable = true;
 
-    # dump settings with: dconf dump / > "$(date +'%FT%H-%M')-gnome.dconf"
-    # convert settings with: dconf2nix -i input.dconf -o output.nix
+    # dump settings with: `dconf dump / > "$(date +'%FT%H-%M')-gnome.dconf"`
+    # convert settings with: `dconf2nix -i input.dconf -o output.nix`
+    # alternative: `gsettings list-recursively > "$(date +'%FT%H-%M')-gnome.gsettings`
     settings = {
       "org/gnome/Console" = {
         audible-bell = mkDefault false;
