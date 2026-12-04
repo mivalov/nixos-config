@@ -17,9 +17,10 @@ in
       # Podman/Buildah/Skopeo read these system-wide settings
       enable = lib.mkDefault true;
 
-      registries = {
+      registries.settings = {
+        # https://github.com/podman-container-tools/container-libs/blob/main/image/docs/containers-registries.conf.5.md
         # Keep it simple with Docker Hub ("docker.io"), without Red Hat's Registry ("quay.io")
-        search = [ "docker.io" ];
+        unqualified-search-registries = [ "docker.io" ];
       };
     };
     podman = {
