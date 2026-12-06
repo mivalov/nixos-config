@@ -17,6 +17,7 @@ in
     ../common/optional/gaming
     ../common/optional/joplin.nix
     ../common/optional/keepassxc.nix
+    ../common/optional/zed-editor.nix
   ];
 
   home.packages = with pkgs; [
