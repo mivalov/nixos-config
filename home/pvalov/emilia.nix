@@ -17,6 +17,7 @@ in
     ../common/optional/gaming
     ../common/optional/joplin.nix
     ../common/optional/keepassxc.nix
+    ../common/optional/zed-editor.nix
   ];
 
   home.packages = with pkgs; [
@@ -51,6 +52,7 @@ in
       favorite-apps = [
         "google-chrome.desktop"
         "org.gnome.Console.desktop"
+        "dev.zed.Zed.desktop"
         "discord.desktop"
         "signal.desktop"
         "appimagekit-joplin.desktop"
